@@ -11,6 +11,6 @@ US04	As a student, I want to register for an event so that my participation in r
 
 US05	As a admin, I want to add new events so that students san participate.
 
-US09	As an admin, I want to approve student participation so that events are properly managed.
+US06	As an admin, I want to approve student participation so that events are properly managed.
 
-US10	As a faculty Coordinator, I want to view participation reports so that I can track student involvement.
+US07	As a faculty Coordinator, I want to view participation reports so that I can track student involvement.
