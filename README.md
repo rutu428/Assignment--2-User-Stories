@@ -41,7 +41,7 @@ US-4: Event Registration
 - Given the student is logged in
 - When the student clicks on register for an event
 - Then the participation should be confirmed
-- 
+
 US-5: Add Event
 
 - Given the admin is logged in
