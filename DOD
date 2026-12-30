@@ -1,5 +1,8 @@
 Definition of Done (DOD)
 
-1. Coding should be completed successfully.
-2. Testing should be completed and errors should be fixed.
-3. Project should work properly as expected.
+1.Code is completed and reviewed.
+2. Acceptance criteria are satisfied.
+3.Unit testing is completed.
+4.No critical bugs remain.
+5.Documentation is updated.
+6.Feature is deployed to test environment.
