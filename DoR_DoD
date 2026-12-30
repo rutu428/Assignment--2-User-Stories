@@ -1,8 +1,11 @@
-Definition of Done (DOD)
+Definition of Done (DoD)
 
-1.Code is completed and reviewed.
-2. Acceptance criteria are satisfied.
-3.Unit testing is completed.
-4.No critical bugs remain.
-5.Documentation is updated.
-6.Feature is deployed to test environment.
+1.Story  implemented
+2.Tested 
+3.Documented
+
+Defintion of Ready (DoR)
+
+1.Story is clear
+2.Acceptance criteria defined
+3.Stakholder identified
